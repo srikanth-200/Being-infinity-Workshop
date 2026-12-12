@@ -15,7 +15,8 @@ h1{
 }
 
 body{
-    background-color: blue;
+    background-color:lightblue;
+    margin:0px;
 }
 .card img{
     width:350px;
@@ -32,3 +33,16 @@ body{
     cursor: pointer;
     background-color: #4CAF50;
 }
+
+.navbar{
+    border: 2px solid black;
+    text-align: center;
+    padding: 15px;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: black;
+    padding: 15px;
+}
+
